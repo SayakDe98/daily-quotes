@@ -1083,3 +1083,10 @@
 > To wake up every day with a whisper of a dream and then put pen to paper to make it a reality
 >
 > — Samuel Colbran, *Kayla: Genius*
+
+
+## 2026-11-29
+
+> Read not only between the lines, but also what is not written.
+>
+> — Vijay Kedia, **
