@@ -1111,3 +1111,10 @@
 > Let us all smile at each other for a smile is the beginning of love.
 >
 > — Mother Teresa, **
+
+
+## 2026-12-04
+
+> Passion without purpose leads to frustration.Purpose without passion leads to procrastination.Passion with purpose leads to success.
+>
+> — Valerie J. Lewis Coleman, *The Wait of Success*
