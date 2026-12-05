@@ -1118,3 +1118,10 @@
 > Passion without purpose leads to frustration.Purpose without passion leads to procrastination.Passion with purpose leads to success.
 >
 > — Valerie J. Lewis Coleman, *The Wait of Success*
+
+
+## 2026-12-05
+
+> In the middle of all the ordinary--something extraordinary shows up.
+>
+> — KariAnne Wood, *So Close to Amazing: Stories of a DIY Life Gone Wrong . . . and Learning to Find the Beauty in Every Imperfection*
