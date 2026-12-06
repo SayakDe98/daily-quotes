@@ -1125,3 +1125,10 @@
 > In the middle of all the ordinary--something extraordinary shows up.
 >
 > — KariAnne Wood, *So Close to Amazing: Stories of a DIY Life Gone Wrong . . . and Learning to Find the Beauty in Every Imperfection*
+
+
+## 2026-12-06
+
+> Soon, when all is well, you're going to look back on this period of your life and be so glad that you never gave up.
+>
+> — Brittany Burgunder, **
