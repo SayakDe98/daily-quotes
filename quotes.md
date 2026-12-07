@@ -1132,3 +1132,10 @@
 > Soon, when all is well, you're going to look back on this period of your life and be so glad that you never gave up.
 >
 > — Brittany Burgunder, **
+
+
+## 2026-12-07
+
+> Just becauseyou feel lostdoesn't meanthat you are.Sometimes youjust have to relax,breathe deep,and trust the pathyou're on.
+>
+> — Lalah Delia, **
