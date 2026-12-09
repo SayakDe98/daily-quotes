@@ -1146,3 +1146,10 @@
 > Focus on living your life, and let the opinions of others be what they are.
 >
 > — Dancolin Flamiano, **
+
+
+## 2026-12-09
+
+> You can blow out a candle, but you cannot blow out a star.
+>
+> — Matshona Dhliwayo, **
