@@ -1153,3 +1153,10 @@
 > You can blow out a candle, but you cannot blow out a star.
 >
 > — Matshona Dhliwayo, **
+
+
+## 2026-12-10
+
+> You are not honored for the fruit you pick, but for the trees you plant.
+>
+> — Matshona Dhliwayo, **
