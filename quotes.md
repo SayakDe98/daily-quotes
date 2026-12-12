@@ -1167,3 +1167,10 @@
 > The penalty for procrastination is the loss of hopes and dreams.
 >
 > — Tai Lopez, **
+
+
+## 2026-12-12
+
+> Charity is certainly greater than any rule. Moreover, all rules must lead to charity.
+>
+> — St. Vincent de Paul, **
