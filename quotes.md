@@ -1209,3 +1209,10 @@
 > They say copying is a form of flattery, I say it's lack of originality.
 >
 > — Elizabeth Blade, **
+
+
+## 2026-12-18
+
+> Anythings possible if you've got enough nerve!!!
+>
+> — J.K. Rowling, **
