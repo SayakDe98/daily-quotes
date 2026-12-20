@@ -1223,3 +1223,10 @@
 > Rain is just God weeping for Earth’s troubles.
 >
 > — Matshona Dhliwayo, **
+
+
+## 2026-12-20
+
+> When you look at a rose try to focus on its beauty, not its thorns.
+>
+> — Matshona Dhliwayo, **
