@@ -1230,3 +1230,10 @@
 > When you look at a rose try to focus on its beauty, not its thorns.
 >
 > — Matshona Dhliwayo, **
+
+
+## 2026-12-21
+
+> If you wanna capture me,capture me wretched,that's the real me.My brokennessis my beauty.My smile isa brief facade.
+>
+> — Apoorva Prajapati, **
