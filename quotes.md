@@ -1251,3 +1251,10 @@
 > We always wanna fight about what we think are our differences, but really we are fighting contrasts of the same.
 >
 > — Allura Eshmun, **
+
+
+## 2026-12-24
+
+> The inability to see air does not prevent us from breathing. Being unable to see God should not prevent us from believing.
+>
+> — Maisie A. Smikle, **
