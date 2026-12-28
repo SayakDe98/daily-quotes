@@ -1279,3 +1279,10 @@
 > Frequently in life, you have to take irrelevant paths in order to reach the correct destination.
 >
 > — Aditi Dufare, *The Mysterious Night*
+
+
+## 2026-12-28
+
+> Too much time is wasted listening to the noise of the mind - and too little is spent living from the love and power of the heart.
+>
+> — Rasheed Ogunlaru, **
