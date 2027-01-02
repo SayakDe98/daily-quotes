@@ -1314,3 +1314,10 @@
 > Being deeply loved by someone gives you strength, while loving someone deeply gives you courage.
 >
 > — Lao Tzu, **
+
+
+## 2027-01-02
+
+> Look after my heart - I've left it with you.
+>
+> — Stephenie Meyer, *Eclipse*
